@@ -1,133 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy – Passes Reader</title>
+  <meta name="description" content="How the Passes Reader Android app handles your data: passes stay on your phone; ads, analytics and crash reports are handled by Google and Sentry.">
+  <link rel="canonical" href="https://jesusm.github.io/passbookPrivacyUrl/">
   <style>
-    body {
-      font-family: system-ui, sans-serif;
-      margin: 0;
-      padding: 2rem;
-      background-color: #f4f4f4;
-      color: #333;
-      line-height: 1.7;
+    :root { --bg: #f4f4f4; --surface: #fff; --text: #333; --heading: #1a1a1a; --muted: #777; --link: #0077cc; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f1020; --surface: #1a1b31; --text: #dfe1f5; --heading: #fff; --muted: #a7abc9; --link: #8ea2ff; }
     }
-
-    header {
-      text-align: center;
-      margin-bottom: 2rem;
-    }
-
-    h1 {
-      font-size: 2.25rem;
-      margin-bottom: 0.5rem;
-    }
-
-    main {
-      max-width: 800px;
-      margin: auto;
-      background-color: #fff;
-      padding: 2rem;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    }
-
-    h2 {
-      margin-top: 2rem;
-      color: #1a1a1a;
-    }
-
-    p, li {
-      margin-bottom: 1rem;
-    }
-
-    ul {
-      padding-left: 1.5rem;
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 3rem;
-      font-size: 0.9rem;
-      color: #777;
-    }
-
-    a {
-      color: #0077cc;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 2rem 1rem; background: var(--bg); color: var(--text); line-height: 1.7; }
+    header { text-align: center; margin-bottom: 2rem; }
+    h1 { font-size: 2.25rem; margin: 0 0 0.5rem; color: var(--heading); }
+    main { max-width: 800px; margin: auto; background: var(--surface); padding: 2rem; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    h2 { margin-top: 2rem; color: var(--heading); font-size: 1.3rem; }
+    p, li { margin-bottom: 0.75rem; }
+    ul { padding-left: 1.5rem; }
+    footer { text-align: center; margin-top: 3rem; font-size: 0.9rem; color: var(--muted); }
+    a { color: var(--link); }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Privacy Policy</h1>
-    <p>For the <strong>Passes Reader</strong> app</p>
-  </header>
+<header>
+  <h1>Privacy Policy</h1>
+  <p>For the <a href="https://jesusm.github.io/passesreader/">Passes Reader</a> Android app</p>
+</header>
+<main>
+  <p>Passes Reader is a free app made by Jesús Manzano Camino. This page explains what data the app handles, where it goes and the choices you have.</p>
 
-  <main>
-    <p><strong>Jesús Manzano Camino</strong> built the Passes Reader app as a Free app. This SERVICE is provided by Jesús Manzano Camino at no cost and is intended for use as is.</p>
+  <h2>Your passes stay on your phone</h2>
+  <p>The passes, cards, card photos and settings you add are stored only on your device. The developer has no server and never receives them.</p>
+  <ul>
+    <li><strong>Backups</strong> are files you create and save wherever you choose. The app does not upload them anywhere.</li>
+    <li><strong>Uninstalling</strong> the app deletes all of this data from your device.</li>
+  </ul>
 
-    <p>This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.</p>
+  <h2>When the app connects to the internet</h2>
+  <ul>
+    <li><strong>Downloading a pass</strong>: when you scan a QR code or open a link to a pass, the app downloads it from that address.</li>
+    <li><strong>Pass updates</strong>: if a pass supports updates and automatic updates are on in Settings, the app asks the server named in the pass (run by the airline, venue or shop that issued it) for a newer version, using the identifier and token included in the pass. You can turn this off in Settings.</li>
+    <li><strong>Ads, analytics and crash reports</strong>, described below.</li>
+  </ul>
 
-    <p>If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.</p>
+  <h2>Third-party services</h2>
+  <p>The app uses these services, which may collect data such as your device model, operating system version, app version, IP address, and identifiers for your device or app install:</p>
+  <ul>
+    <li><strong>Google AdMob</strong> shows ads. It may use your device's advertising ID. In the EEA, the UK and Switzerland the app asks for your consent first, and you can change your choice at any time in Settings &gt; Privacy settings. You can also reset or delete your advertising ID in your Android settings. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a>.</li>
+    <li><strong>Google Analytics for Firebase</strong> records how the app is used (for example which screens are opened) to help improve it.</li>
+    <li><strong>Firebase Crashlytics</strong> and <strong>Sentry</strong> receive crash and error reports: the error, the device and app details above, and the recent screens and actions that led to it. They do not include screenshots of the app or the contents of your passes.</li>
+    <li><strong>Firebase Performance Monitoring</strong> measures how fast the app starts and responds.</li>
+    <li><strong>Firebase Remote Config</strong> lets the developer change some app settings without an update.</li>
+    <li><strong>Google code scanner (Google Play services)</strong> runs the barcode scanner. The camera image is processed on your device by Google Play services, and the app only receives the barcode it reads.</li>
+  </ul>
+  <p>Privacy policies: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://sentry.io/privacy/">Sentry</a>.</p>
 
-    <p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Passes Reader unless otherwise defined in this Privacy Policy.</p>
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Notifications</strong>, for reminders before your passes and live status on the day. You can turn them off at any time.</li>
+    <li><strong>Internet</strong>, for the uses above.</li>
+  </ul>
+  <p>The app does not request access to your location, contacts, camera (the scanner runs in Google Play services) or files beyond those you choose to open.</p>
 
-    <h2>Information Collection and Use</h2>
-    <p>For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.</p>
+  <h2>Selling and sharing</h2>
+  <p>The developer does not sell your data and does not share it with anyone other than the services listed above.</p>
 
-    <p>The app does use third-party services that may collect information used to identify you.</p>
+  <h2>Children</h2>
+  <p>The app is not directed at children under 13, and the developer does not knowingly collect their personal information.</p>
 
-    <p><strong>Link to the privacy policy of third-party service providers used by the app:</strong></p>
-    <ul>
-      <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li>
-      <li><a href="https://firebase.google.com/support/privacy/" target="_blank">Firebase Crashlytics</a></li>
-    </ul>
+  <h2>Changes to this policy</h2>
+  <p>This policy may be updated when the app changes. The new version will be posted on this page with a new effective date.</p>
 
-    <h2>Log Data</h2>
-    <p>I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.</p>
+  <h2>Contact</h2>
+  <p>Questions or requests about your data can be sent to the developer email address shown on the app's <a href="https://play.google.com/store/apps/details?id=com.jesusm.passesreader">Google Play page</a>.</p>
 
-    <h2>Cookies</h2>
-    <p>Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.</p>
-
-    <p>This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.</p>
-
-    <h2>Service Providers</h2>
-    <p>I may employ third-party companies and individuals due to the following reasons:</p>
-    <ul>
-      <li>To facilitate our Service;</li>
-      <li>To provide the Service on our behalf;</li>
-      <li>To perform Service-related services; or</li>
-      <li>To assist us in analyzing how our Service is used.</li>
-    </ul>
-    <p>I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.</p>
-
-    <h2>Security</h2>
-    <p>I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.</p>
-
-    <h2>Links to Other Sites</h2>
-    <p>This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.</p>
-
-    <h2>Children’s Privacy</h2>
-    <p>These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.</p>
-
-    <h2>Changes to This Privacy Policy</h2>
-    <p>I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.</p>
-
-    <p><strong>This policy is effective as of 2021-12-15</strong></p>
-
-    <h2>Contact Us</h2>
-    <p>If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at <a href="mailto:manzanocaminojesus@gmail.com">manzanocaminojesus@gmail.com</a>.</p>
-
-    <p><small>This privacy policy page was created at <a href="https://privacypolicytemplate.net" target="_blank">privacypolicytemplate.net</a> and modified/generated by <a href="https://app-privacy-policy-generator.nisrulz.com/" target="_blank">App Privacy Policy Generator</a>.</small></p>
-  </main>
-
-  <footer>
-    &copy; Jesús Manzano Camino – Passes Reader
-  </footer>
+  <p><em>This policy is effective as of 7 December 2026.</em></p>
+</main>
+<footer>© 2026 Jesús Manzano Camino</footer>
 </body>
 </html>
